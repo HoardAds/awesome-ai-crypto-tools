@@ -69,6 +69,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Trae](https://www.trae.ai/) - Trae is a ByteDance AI-native desktop IDE based on Visual Studio Code where AI agents plan and edit code from natural language.
 - [Kiro](https://kiro.dev/ide/) - Kiro is an agentic AI IDE that turns prompts into structured requirements, designs, and sequenced tasks, then executes and verifies code for developers.
 - [Codebuff](https://codebuff.com) - Codebuff is an open-source AI coding agent that runs in the terminal, coordinating specialized sub-agents to write and edit code from natural-language requests.
+- [Lovable](https://lovable.dev/) - Lovable builds full-stack apps and websites from natural-language prompts in chat, with GitHub sync and one-click publishing for founders, teams, and creators.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -105,6 +106,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Hedra](https://www.hedra.com/) - Hedra is an AI video platform that creates talking character videos from images, audio and text with lip-sync for creators.
 - [Tavus](https://www.tavus.io) - Tavus provides APIs and a no-code maker for real-time conversational AI video agents with face, voice, personality, and memory.
 - [Kaiber](https://kaiber.ai) - Kaiber is an AI creative suite for generating videos, images, and audio, auto-syncing video to music, and editing videos for creators and musicians.
+- [Submagic](https://www.submagic.co) - Submagic is an AI video editor for creators turning raw footage into short videos with animated captions in 118 languages, cuts, B-roll, and music.
 
 ## AI Writing Tools
 
@@ -188,6 +190,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [DeBank](https://debank.com) - DeBank is a portfolio tracker for Ethereum and EVM chains that shows wallet balances and DeFi positions across many chains.
 - [Zerion](https://zerion.io) - Zerion is a crypto wallet for Ethereum, Solana, and DeFi that brings assets, positions, and trades into one portfolio view across 67 chains.
 - [Aave](https://aave.com) - Aave is a decentralised non-custodial liquidity protocol where DeFi users supply crypto assets and borrow against collateral.
+- [PancakeSwap](https://pancakeswap.finance/) - PancakeSwap is a decentralized exchange for crypto traders to swap tokens directly from self-custody wallets across multiple blockchains, including BNB Chain.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
