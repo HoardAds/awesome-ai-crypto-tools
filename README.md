@@ -70,6 +70,8 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Kiro](https://kiro.dev/ide/) - Kiro is an agentic AI IDE that turns prompts into structured requirements, designs, and sequenced tasks, then executes and verifies code for developers.
 - [Codebuff](https://codebuff.com) - Codebuff is an open-source AI coding agent that runs in the terminal, coordinating specialized sub-agents to write and edit code from natural-language requests.
 - [Lovable](https://lovable.dev/) - Lovable builds full-stack apps and websites from natural-language prompts in chat, with GitHub sync and one-click publishing for founders, teams, and creators.
+- [v0](https://v0.app) - Vercel's v0 turns natural-language prompts into full-stack web apps with UI, backend, and logic, ready to deploy for developers, founders, and creators.
+
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -107,6 +109,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Tavus](https://www.tavus.io) - Tavus provides APIs and a no-code maker for real-time conversational AI video agents with face, voice, personality, and memory.
 - [Kaiber](https://kaiber.ai) - Kaiber is an AI creative suite for generating videos, images, and audio, auto-syncing video to music, and editing videos for creators and musicians.
 - [Submagic](https://www.submagic.co) - Submagic is an AI video editor for creators turning raw footage into short videos with animated captions in 118 languages, cuts, B-roll, and music.
+- [Elai](https://elai.io) - Elai turns scripts, prompts, URLs, and presentations into narrated AI avatar videos with 80+ avatars and 75+ languages for training and marketing teams.
 
 ## AI Writing Tools
 
@@ -191,6 +194,8 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Zerion](https://zerion.io) - Zerion is a crypto wallet for Ethereum, Solana, and DeFi that brings assets, positions, and trades into one portfolio view across 67 chains.
 - [Aave](https://aave.com) - Aave is a decentralised non-custodial liquidity protocol where DeFi users supply crypto assets and borrow against collateral.
 - [PancakeSwap](https://pancakeswap.finance/) - PancakeSwap is a decentralized exchange for crypto traders to swap tokens directly from self-custody wallets across multiple blockchains, including BNB Chain.
+- [Curve](https://curve.finance) - Curve is a decentralized exchange using AMMs for stablecoin and volatile-asset trading on Ethereum and EVM chains, issuing crvUSD for DeFi traders and liquidity providers.
+
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
