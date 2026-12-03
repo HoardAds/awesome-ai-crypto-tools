@@ -72,6 +72,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Lovable](https://lovable.dev/) - Lovable builds full-stack apps and websites from natural-language prompts in chat, with GitHub sync and one-click publishing for founders, teams, and creators.
 - [v0](https://v0.app) - Vercel's v0 turns natural-language prompts into full-stack web apps with UI, backend, and logic, ready to deploy for developers, founders, and creators.
 - [OpenCode](https://opencode.ai) - OpenCode is an open-source coding agent for developers that works across desktop, terminal, phone, and code with models from 200+ providers.
+- [goose](https://goose-docs.ai/) - goose is an open-source AI agent that runs locally as a desktop app and CLI, editing files, running commands, and building and testing code.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -111,6 +112,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Submagic](https://www.submagic.co) - Submagic is an AI video editor for creators turning raw footage into short videos with animated captions in 118 languages, cuts, B-roll, and music.
 - [Elai](https://elai.io) - Elai turns scripts, prompts, URLs, and presentations into narrated AI avatar videos with 80+ avatars and 75+ languages for training and marketing teams.
 - [Creatify](https://creatify.ai) - Creatify is an AI video ad generator that turns product URLs into videos with AI scripts, avatars, and voices for marketers and ecommerce teams.
+- [Arcads](https://arcads.ai) - Arcads is an AI platform that creates video ads with AI actors from scripts and product images for marketing and ecommerce teams.
 
 ## AI Writing Tools
 
@@ -197,6 +199,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [PancakeSwap](https://pancakeswap.finance/) - PancakeSwap is a decentralized exchange for crypto traders to swap tokens directly from self-custody wallets across multiple blockchains, including BNB Chain.
 - [Curve](https://curve.finance) - Curve is a decentralized exchange using AMMs for stablecoin and volatile-asset trading on Ethereum and EVM chains, issuing crvUSD for DeFi traders and liquidity providers.
 - [Lido](https://lido.fi) - Lido is a non-custodial Ethereum liquid staking protocol that issues stETH, a liquid staking token usable in DeFi, for ETH stakers.
+- [Hyperliquid](https://hyperliquid.xyz) - Hyperliquid is a decentralized exchange for perpetual futures and spot trading, featuring a fully on-chain order book on its own Layer 1 blockchain.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
