@@ -69,10 +69,12 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Trae](https://www.trae.ai/) - Trae is a ByteDance AI-native desktop IDE based on Visual Studio Code where AI agents plan and edit code from natural language.
 - [Kiro](https://kiro.dev/ide/) - Kiro is an agentic AI IDE that turns prompts into structured requirements, designs, and sequenced tasks, then executes and verifies code for developers.
 - [Codebuff](https://codebuff.com) - Codebuff is an open-source AI coding agent that runs in the terminal, coordinating specialized sub-agents to write and edit code from natural-language requests.
+- 
 - [Lovable](https://lovable.dev/) - Lovable builds full-stack apps and websites from natural-language prompts in chat, with GitHub sync and one-click publishing for founders, teams, and creators.
 - [v0](https://v0.app) - Vercel's v0 turns natural-language prompts into full-stack web apps with UI, backend, and logic, ready to deploy for developers, founders, and creators.
 - [OpenCode](https://opencode.ai) - OpenCode is an open-source coding agent for developers that works across desktop, terminal, phone, and code with models from 200+ providers.
 - [goose](https://goose-docs.ai/) - goose is an open-source AI agent that runs locally as a desktop app and CLI, editing files, running commands, and building and testing code.
+- [Factory](https://factory.com/product/droids) - Factory Droids are AI coding agents for developers and engineering teams that plan, write, test, and ship code using natural language tasks.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -136,6 +138,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 *Meetings that take their own notes.*
 
 - [Fireflies](https://fireflies.ai/?fpr=borjigin-630593) - An AI meeting assistant that records, transcribes, and summarizes meetings. [Review on HoardAds](https://hoardads.com/fireflies-review)
+- [Fathom](https://www.fathom.ai/ai-meeting-assistant) - Fathom is an AI meeting assistant for Zoom, Google Meet, and Teams that tracks calls and creates summaries and follow-ups for team tools.
 
 ## AI Agents
 
@@ -200,6 +203,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Curve](https://curve.finance) - Curve is a decentralized exchange using AMMs for stablecoin and volatile-asset trading on Ethereum and EVM chains, issuing crvUSD for DeFi traders and liquidity providers.
 - [Lido](https://lido.fi) - Lido is a non-custodial Ethereum liquid staking protocol that issues stETH, a liquid staking token usable in DeFi, for ETH stakers.
 - [Hyperliquid](https://hyperliquid.xyz) - Hyperliquid is a decentralized exchange for perpetual futures and spot trading, featuring a fully on-chain order book on its own Layer 1 blockchain.
+- [Safe{Wallet}](https://safe.global/) - Safe{Wallet} is a self-custody smart contract wallet for teams, DAOs, and individuals offering multisig security, programmable access control, and treasury management across multiple blockchains.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
