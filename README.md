@@ -69,7 +69,6 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Trae](https://www.trae.ai/) - Trae is a ByteDance AI-native desktop IDE based on Visual Studio Code where AI agents plan and edit code from natural language.
 - [Kiro](https://kiro.dev/ide/) - Kiro is an agentic AI IDE that turns prompts into structured requirements, designs, and sequenced tasks, then executes and verifies code for developers.
 - [Codebuff](https://codebuff.com) - Codebuff is an open-source AI coding agent that runs in the terminal, coordinating specialized sub-agents to write and edit code from natural-language requests.
-- 
 - [Lovable](https://lovable.dev/) - Lovable builds full-stack apps and websites from natural-language prompts in chat, with GitHub sync and one-click publishing for founders, teams, and creators.
 - [v0](https://v0.app) - Vercel's v0 turns natural-language prompts into full-stack web apps with UI, backend, and logic, ready to deploy for developers, founders, and creators.
 - [OpenCode](https://opencode.ai) - OpenCode is an open-source coding agent for developers that works across desktop, terminal, phone, and code with models from 200+ providers.
