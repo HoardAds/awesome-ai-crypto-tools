@@ -75,6 +75,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [goose](https://goose-docs.ai/) - goose is an open-source AI agent that runs locally as a desktop app and CLI, editing files, running commands, and building and testing code.
 - [Factory](https://factory.com/product/droids) - Factory Droids are AI coding agents for developers and engineering teams that plan, write, test, and ship code using natural language tasks.
 - [Claude Code](https://claude.com/product/claude-code) - Claude Code is Anthropic's agentic coding tool for terminal, IDE, desktop and web, reading codebases, writing code, running tests and opening pull requests.
+- [Refact.ai](https://www.refact.ai/) - Refact.ai is an open-source autonomous AI coding agent for developers with in-IDE chat, code autocompletions, and self-hosted on-premise deployment.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -140,6 +141,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Fireflies](https://fireflies.ai/?fpr=borjigin-630593) - An AI meeting assistant that records, transcribes, and summarizes meetings. [Review on HoardAds](https://hoardads.com/fireflies-review)
 - [Fathom](https://www.fathom.ai/ai-meeting-assistant) - Fathom is an AI meeting assistant for Zoom, Google Meet, and Teams that tracks calls and creates summaries and follow-ups for team tools.
 - [Granola](https://www.granola.ai) - Granola is an AI meeting notepad that transcribes computer audio without a bot and enhances your own notes for busy meeting attendees.
+- [Otter.ai](https://otter.ai) - Otter.ai is an AI notetaker that provides live transcription, summaries, and action items for meetings, compatible with Zoom, Google Meet, and Microsoft Teams.
 
 ## AI Agents
 
@@ -206,6 +208,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Hyperliquid](https://hyperliquid.xyz) - Hyperliquid is a decentralized exchange for perpetual futures and spot trading, featuring a fully on-chain order book on its own Layer 1 blockchain.
 - [Safe{Wallet}](https://safe.global/) - Safe{Wallet} is a self-custody smart contract wallet for teams, DAOs, and individuals offering multisig security, programmable access control, and treasury management across multiple blockchains.
 - [Morpho](https://morpho.org) - Morpho is an open onchain credit network enabling DeFi users and apps to lend and borrow crypto via markets and vaults.
+- [Pendle](https://www.pendle.finance/pendle) - Pendle is a permissionless DeFi yield-trading protocol that splits yield-bearing assets into principal and yield tokens for fixed-yield strategies.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
