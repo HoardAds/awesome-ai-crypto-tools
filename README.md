@@ -76,6 +76,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Factory](https://factory.com/product/droids) - Factory Droids are AI coding agents for developers and engineering teams that plan, write, test, and ship code using natural language tasks.
 - [Claude Code](https://claude.com/product/claude-code) - Claude Code is Anthropic's agentic coding tool for terminal, IDE, desktop and web, reading codebases, writing code, running tests and opening pull requests.
 - [Refact.ai](https://www.refact.ai/) - Refact.ai is an open-source autonomous AI coding agent for developers with in-IDE chat, code autocompletions, and self-hosted on-premise deployment.
+- [PearAI](https://pearai.com) - PearAI is an open-source VS Code fork that integrates AI chat, inline edits, and codebase context for developers.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -116,6 +117,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Elai](https://elai.io) - Elai turns scripts, prompts, URLs, and presentations into narrated AI avatar videos with 80+ avatars and 75+ languages for training and marketing teams.
 - [Creatify](https://creatify.ai) - Creatify is an AI video ad generator that turns product URLs into videos with AI scripts, avatars, and voices for marketers and ecommerce teams.
 - [Arcads](https://arcads.ai) - Arcads is an AI platform that creates video ads with AI actors from scripts and product images for marketing and ecommerce teams.
+- [Veo](https://deepmind.google/models/veo/) - Veo is Google DeepMind's text-to-video model for creators that turns text prompts and images into videos with synchronized audio.
 
 ## AI Writing Tools
 
@@ -209,6 +211,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Safe{Wallet}](https://safe.global/) - Safe{Wallet} is a self-custody smart contract wallet for teams, DAOs, and individuals offering multisig security, programmable access control, and treasury management across multiple blockchains.
 - [Morpho](https://morpho.org) - Morpho is an open onchain credit network enabling DeFi users and apps to lend and borrow crypto via markets and vaults.
 - [Pendle](https://www.pendle.finance/pendle) - Pendle is a permissionless DeFi yield-trading protocol that splits yield-bearing assets into principal and yield tokens for fixed-yield strategies.
+- [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser extension that swaps and bridges tokens across EVM networks.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
