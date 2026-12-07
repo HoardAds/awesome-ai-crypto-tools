@@ -188,6 +188,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [1inch](https://1inch.com) - A non-custodial DEX aggregator that finds the best token swap rates across multiple networks directly from your wallet.
 - [Gemini](https://www.gemini.com) - A regulated US cryptocurrency exchange and custodian for buying, selling, and storing crypto.
 - [DEX Screener](https://dexscreener.com) - DEX Screener offers free, real-time charting and analytics for DeFi traders tracking tokens on decentralized exchanges across multiple blockchains.
+- [DexPaprika](https://dexpaprika.com) - A DEX data platform and API for token prices, liquidity pools and OHLCV across 30+ chains, with a free tier that needs no API key to start.
 - [Jupiter](https://jup.ag) - A Solana DEX aggregator that routes token swaps across Solana DEXs to find the best price, with limit and DCA orders for traders.
 - [KuCoin](https://www.kucoin.com) - KuCoin is an exchange founded in 2017 offering crypto traders spot and futures trading on 700+ listed tokens.
 - [Gate.io](https://www.gate.io) - Gate.io is a 2013-founded cryptocurrency exchange offering spot and derivatives trading across numerous altcoins.
