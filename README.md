@@ -175,6 +175,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Phantom](https://phantom.app) - A self-custody wallet for managing crypto assets and NFTs across supported blockchains.
 - [Uniswap](https://uniswap.org) - A decentralized exchange for swapping tokens without a central order book.
 - [CoinMarketCap](https://coinmarketcap.com) - A cryptocurrency market data platform tracking prices, market capitalizations, and rankings.
+- [CoinPaprika](https://coinpaprika.com) - A cryptocurrency market data platform and API with prices, exchanges and historical OHLCV for 12,000+ coins, with a free API tier.
 - [Bybit](https://www.bybit.com/) - A cryptocurrency exchange for spot and derivatives trading.
 - [OKX](https://www.okx.com) - A large cryptocurrency exchange for spot and derivatives trading with a built-in Web3 wallet.
 - [Trust Wallet](https://trustwallet.com) - A self-custody crypto wallet for mobile and browser that stores, swaps, and stakes crypto across 100+ blockchains.
