@@ -213,8 +213,8 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Safe{Wallet}](https://safe.global/) - Safe{Wallet} is a self-custody smart contract wallet for teams, DAOs, and individuals offering multisig security, programmable access control, and treasury management across multiple blockchains.
 - [Morpho](https://morpho.org) - Morpho is an open onchain credit network enabling DeFi users and apps to lend and borrow crypto via markets and vaults.
 - [Pendle](https://www.pendle.finance/pendle) - Pendle is a permissionless DeFi yield-trading protocol that splits yield-bearing assets into principal and yield tokens for fixed-yield strategies.
-- [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser-  extension that swaps and bridges tokens across EVM networks.
--  [CoinStats](https://coinstats.app) - CoinStats is a crypto portfolio tracker for investors that syncs 300+ wallets and exchanges with live prices for 20,000+ coins.
+- [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser extension that swaps and bridges tokens across EVM networks.
+- [CoinStats](https://coinstats.app) - CoinStats is a crypto portfolio tracker for investors that syncs 300+ wallets and exchanges with live prices for 20,000+ coins.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
