@@ -77,6 +77,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Claude Code](https://claude.com/product/claude-code) - Claude Code is Anthropic's agentic coding tool for terminal, IDE, desktop and web, reading codebases, writing code, running tests and opening pull requests.
 - [Refact.ai](https://www.refact.ai/) - Refact.ai is an open-source autonomous AI coding agent for developers with in-IDE chat, code autocompletions, and self-hosted on-premise deployment.
 - [PearAI](https://pearai.com) - PearAI is an open-source VS Code fork that integrates AI chat, inline edits, and codebase context for developers.
+- [Ellipsis](https://ellipsis.dev) - Ellipsis is an AI platform that runs coding agents in the cloud and reviews pull requests for engineering teams.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -135,6 +136,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Writesonic](https://writesonic.com) - An AI writing platform for marketers and content teams that generates SEO content, blogs, ads, and product descriptions.
 - [Rytr](https://rytr.me) - Rytr is an AI writing assistant that generates marketing copy, emails, blog sections, and product descriptions from 40+ templates, with a free plan.
 - [Frase](https://www.frase.io) - Frase is an AI tool for SEO content research, briefs, and writing for marketers and content teams.
+- [Anyword](https://www.anyword.com) - Anyword is an AI copywriting platform that generates marketing copy and scores each version's predicted performance for marketers.
 
 ## AI Meeting Tools
 
@@ -211,7 +213,8 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Safe{Wallet}](https://safe.global/) - Safe{Wallet} is a self-custody smart contract wallet for teams, DAOs, and individuals offering multisig security, programmable access control, and treasury management across multiple blockchains.
 - [Morpho](https://morpho.org) - Morpho is an open onchain credit network enabling DeFi users and apps to lend and borrow crypto via markets and vaults.
 - [Pendle](https://www.pendle.finance/pendle) - Pendle is a permissionless DeFi yield-trading protocol that splits yield-bearing assets into principal and yield tokens for fixed-yield strategies.
-- [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser extension that swaps and bridges tokens across EVM networks.
+- [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser-  extension that swaps and bridges tokens across EVM networks.
+-  [CoinStats](https://coinstats.app) - CoinStats is a crypto portfolio tracker for investors that syncs 300+ wallets and exchanges with live prices for 20,000+ coins.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
