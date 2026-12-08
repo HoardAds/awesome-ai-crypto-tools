@@ -175,6 +175,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [CoinGecko](https://www.coingecko.com) - A cryptocurrency price and market data platform tracking prices, market caps, and trading volume.
 - [TradingView](https://www.tradingview.com/) - A charting and market data platform for crypto, stocks, and other markets.
 - [Phantom](https://phantom.app) - A self-custody wallet for managing crypto assets and NFTs across supported blockchains.
+- [IMBA Wallet](https://imbawallet.com) - Multi-chain crypto wallet (Web & Telegram Mini App) with instant USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs, and AI agent MCP/REST API.
 - [Uniswap](https://uniswap.org) - A decentralized exchange for swapping tokens without a central order book.
 - [CoinMarketCap](https://coinmarketcap.com) - A cryptocurrency market data platform tracking prices, market capitalizations, and rankings.
 - [Bybit](https://www.bybit.com/) - A cryptocurrency exchange for spot and derivatives trading.
