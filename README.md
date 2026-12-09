@@ -78,7 +78,9 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Refact.ai](https://www.refact.ai/) - Refact.ai is an open-source autonomous AI coding agent for developers with in-IDE chat, code autocompletions, and self-hosted on-premise deployment.
 - [PearAI](https://pearai.com) - PearAI is an open-source VS Code fork that integrates AI chat, inline edits, and codebase context for developers.
 - [Ellipsis](https://ellipsis.dev) - Ellipsis is an AI platform that runs coding agents in the cloud and reviews pull requests for engineering teams.
+- [Greptile](https://www.greptile.com) - Greptile is an AI code review agent that automatically reviews pull requests using full codebase context for engineering teams.
 ## AI Video Tools
+
 
 *Text in, video out — the new creative stack.*
 
@@ -146,6 +148,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Fathom](https://www.fathom.ai/ai-meeting-assistant) - Fathom is an AI meeting assistant for Zoom, Google Meet, and Teams that tracks calls and creates summaries and follow-ups for team tools.
 - [Granola](https://www.granola.ai) - Granola is an AI meeting notepad that transcribes computer audio without a bot and enhances your own notes for busy meeting attendees.
 - [Otter.ai](https://otter.ai) - Otter.ai is an AI notetaker that provides live transcription, summaries, and action items for meetings, compatible with Zoom, Google Meet, and Microsoft Teams.
+- [tl;dv](https://tldv.io) - tl;dv is an AI meeting tool that records, transcribes and summarizes Zoom, Google Meet and Microsoft Teams meetings for teams.
 
 ## AI Agents
 
@@ -215,6 +218,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Pendle](https://www.pendle.finance/pendle) - Pendle is a permissionless DeFi yield-trading protocol that splits yield-bearing assets into principal and yield tokens for fixed-yield strategies.
 - [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser extension that swaps and bridges tokens across EVM networks.
 - [CoinStats](https://coinstats.app) - CoinStats is a crypto portfolio tracker for investors that syncs 300+ wallets and exchanges with live prices for 20,000+ coins.
+- [Polymarket](https://polymarket.com) - Polymarket is a prediction market where users trade contracts on outcomes of real-world events including politics, sports, crypto and finance.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
