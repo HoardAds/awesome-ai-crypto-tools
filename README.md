@@ -81,7 +81,6 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Greptile](https://www.greptile.com) - Greptile is an AI code review agent that automatically reviews pull requests using full codebase context for engineering teams.
 ## AI Video Tools
 
-
 *Text in, video out — the new creative stack.*
 
 - [Runway](https://runwayml.com) - A creative platform for AI-generated and edited video.
