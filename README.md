@@ -136,6 +136,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Wordtune](https://www.wordtune.com) - An AI writing assistant that rewrites sentences, adjusts tone, and checks grammar to improve clarity.
 - [Sudowrite](https://www.sudowrite.com) - An AI writing partner for fiction writers that helps draft, rewrite, and finish novels while keeping their own voice.
 - [Writesonic](https://writesonic.com) - An AI writing platform for marketers and content teams that generates SEO content, blogs, ads, and product descriptions.
+- [StudyArena](https://studyarena.com) - A study tool with free three-model comparisons of writing feedback and explanations.
 - [Rytr](https://rytr.me) - Rytr is an AI writing assistant that generates marketing copy, emails, blog sections, and product descriptions from 40+ templates, with a free plan.
 - [Frase](https://www.frase.io) - Frase is an AI tool for SEO content research, briefs, and writing for marketers and content teams.
 - [Anyword](https://www.anyword.com) - Anyword is an AI copywriting platform that generates marketing copy and scores each version's predicted performance for marketers.
@@ -181,6 +182,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Phantom](https://phantom.app) - A self-custody wallet for managing crypto assets and NFTs across supported blockchains.
 - [Uniswap](https://uniswap.org) - A decentralized exchange for swapping tokens without a central order book.
 - [CoinMarketCap](https://coinmarketcap.com) - A cryptocurrency market data platform tracking prices, market capitalizations, and rankings.
+- [CoinPaprika](https://coinpaprika.com) - A cryptocurrency market data platform and API with prices, exchanges and historical OHLCV for 12,000+ coins, with a free API tier.
 - [Bybit](https://www.bybit.com/) - A cryptocurrency exchange for spot and derivatives trading.
 - [OKX](https://www.okx.com) - A large cryptocurrency exchange for spot and derivatives trading with a built-in Web3 wallet.
 - [Trust Wallet](https://trustwallet.com) - A self-custody crypto wallet for mobile and browser that stores, swaps, and stakes crypto across 100+ blockchains.
@@ -194,6 +196,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [1inch](https://1inch.com) - A non-custodial DEX aggregator that finds the best token swap rates across multiple networks directly from your wallet.
 - [Gemini](https://www.gemini.com) - A regulated US cryptocurrency exchange and custodian for buying, selling, and storing crypto.
 - [DEX Screener](https://dexscreener.com) - DEX Screener offers free, real-time charting and analytics for DeFi traders tracking tokens on decentralized exchanges across multiple blockchains.
+- [DexPaprika](https://dexpaprika.com) - A DEX data platform and API for token prices, liquidity pools and OHLCV across 30+ chains, with a free tier that needs no API key to start.
 - [Jupiter](https://jup.ag) - A Solana DEX aggregator that routes token swaps across Solana DEXs to find the best price, with limit and DCA orders for traders.
 - [KuCoin](https://www.kucoin.com) - KuCoin is an exchange founded in 2017 offering crypto traders spot and futures trading on 700+ listed tokens.
 - [Gate.io](https://www.gate.io) - Gate.io is a 2013-founded cryptocurrency exchange offering spot and derivatives trading across numerous altcoins.
