@@ -79,6 +79,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [PearAI](https://pearai.com) - PearAI is an open-source VS Code fork that integrates AI chat, inline edits, and codebase context for developers.
 - [Ellipsis](https://ellipsis.dev) - Ellipsis is an AI platform that runs coding agents in the cloud and reviews pull requests for engineering teams.
 - [Greptile](https://www.greptile.com) - Greptile is an AI code review agent that automatically reviews pull requests using full codebase context for engineering teams.
+- [Bito](https://bito.ai) - Bito is an AI code review agent that reviews pull requests on GitHub, GitLab and Bitbucket with codebase context for engineering teams.
 ## AI Video Tools
 
 *Text in, video out — the new creative stack.*
@@ -148,6 +149,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Granola](https://www.granola.ai) - Granola is an AI meeting notepad that transcribes computer audio without a bot and enhances your own notes for busy meeting attendees.
 - [Otter.ai](https://otter.ai) - Otter.ai is an AI notetaker that provides live transcription, summaries, and action items for meetings, compatible with Zoom, Google Meet, and Microsoft Teams.
 - [tl;dv](https://tldv.io) - tl;dv is an AI meeting tool that records, transcribes and summarizes Zoom, Google Meet and Microsoft Teams meetings for teams.
+- [Read AI](https://www.read.ai) - Read AI is an AI meeting assistant that joins Zoom, Google Meet and Teams meetings and produces transcripts, summaries and action items for teams.
 
 ## AI Agents
 
@@ -218,6 +220,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Rainbow](https://rainbow.me) - Rainbow is an open-source, self-custodial Ethereum wallet for mobile and browser extension that swaps and bridges tokens across EVM networks.
 - [CoinStats](https://coinstats.app) - CoinStats is a crypto portfolio tracker for investors that syncs 300+ wallets and exchanges with live prices for 20,000+ coins.
 - [Polymarket](https://polymarket.com) - Polymarket is a prediction market where users trade contracts on outcomes of real-world events including politics, sports, crypto and finance.
+- [Kalshi](https://kalshi.com) - Kalshi is a CFTC-regulated prediction market exchange where users trade event contracts on real-world outcomes, including crypto prices.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
