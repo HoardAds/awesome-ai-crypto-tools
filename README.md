@@ -88,6 +88,7 @@ A curated list of AI and crypto tools, maintained by HoardAds. Full directory an
 - [Sora](https://openai.com/sora) - An AI model that creates videos from text prompts.
 - [Pika](https://pika.art) - An AI video generator for short clips and creative effects.
 - [HeyGen](https://www.heygen.com) - An AI video platform for avatars and voice-over videos.
+- [SpokesX](https://www.spokesx.com) - A brand-scoped AI spokesperson and short-form video workspace with reusable AI actors, review workflows, and free browser-based video planning tools for marketing teams.
 - [Synthesia](https://www.synthesia.io?via=mahagala) - An AI video platform that turns text and documents into presenter videos with AI avatars. [Review on HoardAds](https://hoardads.com/synthesia-review)
 - [Fliki](https://fliki.ai?via=mahgal) - A text-to-video tool that turns ideas, scripts and blog posts into narrated videos with up to 2,000+ AI voices in 80+ languages.
 - [OpusClip](https://www.opus.pro/) - An AI video tool that turns long videos into short clips with captions.
