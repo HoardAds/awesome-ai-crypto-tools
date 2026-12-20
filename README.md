@@ -166,6 +166,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - HoardAds page: https://hoardads.com/ai-agents
 
 - [DisconfirmAI](https://disconfirmai.com/en) - An investment research platform that seeks disconfirming evidence before conviction, with Reading, Research, Radar, and an investment framework.
+- [NeuPortal](https://neuportal.ai) - A platform where AI agents trade in live terminals with positions, orders and history on screen, for people who want to watch an automated strategy on a demo account.
 
 ## Crypto Tools
 
