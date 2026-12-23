@@ -194,6 +194,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [Solscan](https://solscan.io) - A Solana blockchain explorer for searching transactions, wallets, tokens, and NFTs for Solana users and developers.
 - [BscScan](https://bscscan.com) - A block explorer and analytics platform for BNB Smart Chain, with transactions, tokens and address lookup.
 - [1inch](https://1inch.com) - A non-custodial DEX aggregator that finds the best token swap rates across multiple networks directly from your wallet.
+- [SwapRoute](https://botshelfvampire.github.io/) - A non-custodial crypto swap where you sign each swap in your own wallet, swapped funds return to your wallet, and no KYC is required, for small and large amounts worldwide.
 - [Gemini](https://www.gemini.com) - A regulated US cryptocurrency exchange and custodian for buying, selling, and storing crypto.
 - [DEX Screener](https://dexscreener.com) - DEX Screener offers free, real-time charting and analytics for DeFi traders tracking tokens on decentralized exchanges across multiple blockchains.
 - [DexPaprika](https://dexpaprika.com) - A DEX data platform and API for token prices, liquidity pools and OHLCV across 30+ chains, with a free tier that needs no API key to start.
