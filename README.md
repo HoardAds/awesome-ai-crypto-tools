@@ -224,6 +224,7 @@ Muse is Meta's personal AI agent, launched September 8, 2026. It is available in
 - [CoinStats](https://coinstats.app) - CoinStats is a crypto portfolio tracker for investors that syncs 300+ wallets and exchanges with live prices for 20,000+ coins.
 - [Polymarket](https://polymarket.com) - Polymarket is a prediction market where users trade contracts on outcomes of real-world events including politics, sports, crypto and finance.
 - [Kalshi](https://kalshi.com) - Kalshi is a CFTC-regulated prediction market exchange where users trade event contracts on real-world outcomes, including crypto prices.
+- [SwapRoute Pay](https://botshelfvampire.github.io/pay/) - A free tool that creates stablecoin payment links and QR codes for USDC and USDT on 7 EVM chains, with payments going straight from the payer's wallet to the recipient's wallet.
 ## VPN & Privacy Tools
 
 *Mainstream, audited privacy tools — no sketchy freebies.*
